@@ -1,0 +1,8 @@
+# Skills registry — human/README-facing list of available skills
+# Claude Code discovers skills from skills/*/SKILL.md; this file is for documentation only
+
+- name: example-skill
+  description: An example skill demonstrating the SKILL.md format
+  invocation: /claude-plugin:example-skill
+  when_to_use: When you need to review code or perform a common task
+  allowed-tools: [Read, Glob, Grep, Bash]
