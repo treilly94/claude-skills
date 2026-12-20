@@ -1,5 +1,5 @@
 ---
-name: raise-issue
+name: add
 description: Raise a GitHub Issue in the current remote repository, checking for duplicates first
 when_to_use: Use to report a bug, feature request, or task in a GitHub-hosted repo under treilly94 (personal/POC) or snailhat (mature/production)
 argument-hint: [title]
@@ -11,11 +11,11 @@ allowed-tools: Read Bash mcp__plugin_github_github__search_issues mcp__plugin_gi
 effort: medium
 ---
 
-# Raise Issue
+# Add Issue
 
 ## Usage
 
-`/claude-plugin:raise-issue [title]`
+`/backlog:add [title]`
 
 ## Instructions
 
@@ -24,6 +24,6 @@ effort: medium
 3. **Create**: if no duplicate, ask for (or use the given) title, body, labels, and assignees, then create the issue via `issue_write` with method `create`.
 4. **Report**: give the user the issue number and URL once created.
 
-## Category
+## Plugin
 
-Project Management
+Backlog

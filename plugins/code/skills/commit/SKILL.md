@@ -1,7 +1,7 @@
 ---
 name: commit
-description: Create a conventional commit message for the current repository with required Co-Authored-By attribution
-when_to_use: Use when changes are ready to commit and you want a conventional-commit message following workspace standards
+description: Create a conventional commit message for the current repository with Co-Authored-By attribution
+when_to_use: Use when changes are ready to commit and you want a conventional-commit message
 argument-hint: [scope]
 arguments:
   - scope
@@ -15,7 +15,7 @@ effort: low
 
 ## Usage
 
-`/claude-plugin:commit [scope]`
+`/code:commit [scope]`
 
 ## Instructions
 
@@ -28,6 +28,6 @@ effort: low
 
 5. **Apply**: hand the message to the user, or run `git commit` only if they ask.
 
-## Category
+## Plugin
 
-Code Quality
+Code

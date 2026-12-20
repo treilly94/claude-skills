@@ -1,5 +1,5 @@
 ---
-name: project-setup
+name: setup
 description: Scaffold a new project following workspace standards (language, formatter, linter, build file, licence, GitHub remote, CI, deploy target)
 when_to_use: Use when starting a new project under ~/Documents/code
 argument-hint: [name]
@@ -15,7 +15,7 @@ effort: high
 
 ## Usage
 
-`/claude-plugin:project-setup <name>`
+`/project:setup <name>`
 
 ## Instructions
 
@@ -34,6 +34,6 @@ Ask the user for each choice, then create files only after they confirm:
 
 Write nothing until the user confirms all choices.
 
-## Category
+## Plugin
 
-Project Setup
+Project

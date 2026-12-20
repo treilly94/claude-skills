@@ -1,7 +1,7 @@
 ---
-name: backlog-refinement
-description: Groom the issue backlog — triage, relabel, re-prioritize, and close stale items
-when_to_use: Use when the issue backlog needs tidying: unstated priorities, missing labels, wrong assignees, or stale open items
+name: refine
+description: Groom the issue backlog — triage, relabel, re-prioritize, close stale items
+when_to_use: When the issue backlog needs tidying: unstated priorities, missing labels, wrong assignees, or stale open items
 argument-hint: [state]
 arguments:
   - state
@@ -11,11 +11,11 @@ allowed-tools: Read Bash mcp__plugin_github_github__list_issues mcp__plugin_gith
 effort: medium
 ---
 
-# Backlog Refinement
+# Refine Backlog
 
 ## Usage
 
-`/claude-plugin:backlog-refinement [state]`
+`/backlog:refine [state]`
 
 ## Instructions
 
@@ -23,6 +23,6 @@ effort: medium
 2. **Local repos**: review `planning/` markdown files and repo issue-tracking markdown; suggest edits, splits, or closures.
 3. **Report**: summarize what was triaged, updated, closed, and skipped, with reasons for each.
 
-## Category
+## Plugin
 
-Project Management
+Backlog

@@ -1,0 +1,13 @@
+{
+  "name": "code",
+  "displayName": "Code",
+  "version": "1.0.0",
+  "description": "Code quality skills: code review and conventional commit messages",
+  "author": { "name": "Tom" },
+  "homepage": "https://github.com/treilly94/claude-skills",
+  "repository": "https://github.com/treilly94/claude-skills",
+  "license": "GPL-3.0",
+  "keywords": ["claude", "plugin", "skills", "commands", "code"],
+  "defaultEnabled": true,
+  "skills": ["review", "commit"]
+}

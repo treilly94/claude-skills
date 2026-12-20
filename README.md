@@ -1,20 +1,26 @@
-# Claude Plugin
+# Claude Skills
 
 A personal collection of reusable Claude skills for Claude Code. This repo holds skills that can be versioned, shared, and maintained independently across projects.
 
 ## Skills
 
-This repo contains a `skills/` directory with individual skill modules. Each skill has a `SKILL.md` file with YAML frontmatter defining its name, description, and invocation command.
+Skills are grouped into plugins, each with its own invocation prefix:
 
-Skills are grouped into categories:
+| Plugin | Prefix | Skills |
+| --- | --- | --- |
+| Code | `/code` | `review`, `commit` |
+| Backlog | `/backlog` | `add`, `refine` |
+| Project | `/project` | `setup` |
 
-| Category | Skills |
-| --- | --- |
-| Code Quality | `code-review`, `commit` |
-| Project Management | `raise-issue`, `backlog-refinement` |
-| Project Setup | `project-setup` |
+To invoke a skill:
 
-To add a new skill, create a directory under `skills/` with a `SKILL.md` file:
+`/code:review [path]`
+`/code:commit [scope]`
+`/backlog:add [title]`
+`/backlog:refine [state]`
+`/project:setup <name>`
+
+To add a new skill, create a directory under `plugins/<plugin>/skills/<name>/` with a `SKILL.md` file:
 
 ```markdown
 ---
@@ -25,7 +31,7 @@ description: What the skill does and when to use it
 <skill instructions>
 ```
 
-Skills are available via `/claude-plugin:<skill-name>` after the plugin is loaded. The full registry with `when_to_use` and `allowed-tools` per skill lives in `skills.yaml`.
+Skills are available via `/<plugin>:<skill-name>` after the plugin is loaded. The full registry with `when_to_use` and `allowed-tools` per skill lives in `skills.yaml`.
 
 ## License
 
@@ -36,4 +42,4 @@ This project is licensed under the [GPL-3.0](LICENSE).
 This project follows the workspace standards defined in the root `CLAUDE.md`:
 - GitHub remote under `treilly94` org (personal/POC work)
 - OSI-approved licence file
-- Plugin skills namespaced as `/claude-plugin:<skill>`
+- Plugin skills namespaced as `/<plugin>:<skill>`

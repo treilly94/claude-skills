@@ -1,0 +1,13 @@
+{
+  "name": "project",
+  "displayName": "Project",
+  "version": "1.0.0",
+  "description": "Project setup skill: scaffold new projects following workspace standards",
+  "author": { "name": "Tom" },
+  "homepage": "https://github.com/treilly94/claude-skills",
+  "repository": "https://github.com/treilly94/claude-skills",
+  "license": "GPL-3.0",
+  "keywords": ["claude", "plugin", "skills", "commands", "project", "setup"],
+  "defaultEnabled": true,
+  "skills": ["setup"]
+}

@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: review
 description: Review changed code for correctness bugs, style problems, and CLAUDE.md compliance before committing
 when_to_use: Use before committing changes, or on any file/diff you want vetted. Report bugs first, then style, then standards compliance; suggest fixes but don't apply them unless asked.
 argument-hint: [path]
@@ -15,7 +15,7 @@ effort: medium
 
 ## Usage
 
-`/claude-plugin:code-review [path]`
+`/code:review [path]`
 
 ## Instructions
 
@@ -24,6 +24,6 @@ effort: medium
 3. **Report**: list findings most-severe first, each anchored to `file:line`, with a concrete failure scenario. Mark pre-existing issues separately from ones the change introduces.
 4. **Don't fix unless asked**: report only — suggest fixes, don't apply them unless the user explicitly asks.
 
-## Category
+## Plugin
 
-Code Quality
+Code

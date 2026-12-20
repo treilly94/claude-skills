@@ -1,0 +1,13 @@
+{
+  "name": "backlog",
+  "displayName": "Backlog",
+  "version": "1.0.0",
+  "description": "Issue management skills: raise and refine GitHub Issues",
+  "author": { "name": "Tom" },
+  "homepage": "https://github.com/treilly94/claude-skills",
+  "repository": "https://github.com/treilly94/claude-skills",
+  "license": "GPL-3.0",
+  "keywords": ["claude", "plugin", "skills", "commands", "issues", "backlog"],
+  "defaultEnabled": true,
+  "skills": ["add", "refine"]
+}
