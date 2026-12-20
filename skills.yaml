@@ -1,8 +1,44 @@
 # Skills registry — human/README-facing list of available skills
 # Claude Code discovers skills from skills/*/SKILL.md; this file is for documentation only
 
+## Code Quality
+
 - name: example-skill
   description: An example skill demonstrating the SKILL.md format
   invocation: /claude-plugin:example-skill
   when_to_use: When you need to review code or perform a common task
   allowed-tools: [Read, Glob, Grep, Bash]
+
+- name: code-review
+  description: Review changed code for correctness bugs, style problems, and CLAUDE.md compliance before committing
+  invocation: /claude-plugin:code-review
+  when_to_use: Before committing changes, or on any file/diff you want vetted
+  allowed-tools: Read Glob Grep Bash
+
+- name: commit
+  description: Create a conventional commit message for the current repository with Co-Authored-By attribution
+  invocation: /claude-plugin:commit
+  when_to_use: When changes are ready to commit and you want a conventional-commit message
+  allowed-tools: Read Bash
+
+## Project Management
+
+- name: raise-issue
+  description: Raise a GitHub Issue in the current remote repository, checking for duplicates first
+  invocation: /claude-plugin:raise-issue
+  when_to_use: To report a bug, feature request, or task in a GitHub-hosted repo
+  allowed-tools: Read Bash mcp__plugin_github_github__search_issues mcp__plugin_github_github__issue_write mcp__plugin_github_github__list_issues
+
+- name: backlog-refinement
+  description: Groom the issue backlog — triage, relabel, re-prioritize, close stale items
+  invocation: /claude-plugin:backlog-refinement
+  when_to_use: When the issue backlog needs tidying
+  allowed-tools: Read Bash mcp__plugin_github_github__list_issues mcp__plugin_github_github__issue_write mcp__plugin_github_github__update_issue_status
+
+## Project Setup
+
+- name: project-setup
+  description: Scaffold a new project following workspace standards (language, formatter, linter, build file, licence, GitHub remote, CI, deploy target)
+  invocation: /claude-plugin:project-setup
+  when_to_use: When starting a new project under ~/Documents/code
+  allowed-tools: Read Write Bash Glob

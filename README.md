@@ -6,6 +6,14 @@ A personal collection of reusable Claude skills for Claude Code. This repo holds
 
 This repo contains a `skills/` directory with individual skill modules. Each skill has a `SKILL.md` file with YAML frontmatter defining its name, description, and invocation command.
 
+Skills are grouped into categories:
+
+| Category | Skills |
+| --- | --- |
+| Code Quality | `code-review`, `commit` |
+| Project Management | `raise-issue`, `backlog-refinement` |
+| Project Setup | `project-setup` |
+
 To add a new skill, create a directory under `skills/` with a `SKILL.md` file:
 
 ```markdown
@@ -17,7 +25,7 @@ description: What the skill does and when to use it
 <skill instructions>
 ```
 
-Skills are available via `/claude-plugin:<skill-name>` after the plugin is loaded.
+Skills are available via `/claude-plugin:<skill-name>` after the plugin is loaded. The full registry with `when_to_use` and `allowed-tools` per skill lives in `skills.yaml`.
 
 ## License
 
