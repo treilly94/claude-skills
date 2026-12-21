@@ -8,6 +8,5 @@
   "repository": "https://github.com/treilly94/claude-skills",
   "license": "GPL-3.0",
   "keywords": ["claude", "plugin", "skills", "commands", "code"],
-  "defaultEnabled": true,
-  "skills": ["review", "commit"]
+  "defaultEnabled": true
 }
