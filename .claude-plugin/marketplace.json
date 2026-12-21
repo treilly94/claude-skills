@@ -1,0 +1,27 @@
+{
+  "name": "claude-skills",
+  "owner": { "name": "Tom" },
+  "plugins": [
+    {
+      "name": "backlog",
+      "source": "./plugins/backlog",
+      "description": "Issue management skills: raise and refine GitHub Issues",
+      "version": "1.0.0",
+      "defaultEnabled": true
+    },
+    {
+      "name": "code",
+      "source": "./plugins/code",
+      "description": "Code quality skills: code review and conventional commit messages",
+      "version": "1.0.0",
+      "defaultEnabled": true
+    },
+    {
+      "name": "project",
+      "source": "./plugins/project",
+      "description": "Project setup skill: scaffold new projects following workspace standards",
+      "version": "1.0.0",
+      "defaultEnabled": true
+    }
+  ]
+}
