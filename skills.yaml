@@ -36,3 +36,11 @@
   invocation: /project:setup
   when_to_use: When starting a new project under ~/Documents/code
   allowed-tools: Read Write Bash Glob
+
+## Visual (/visual)
+
+- name: screenshot-session
+  description: Start a dev server and capture screenshots of specified routes in desktop and mobile viewport sizes, then upload them to a PR
+  invocation: /visual:screenshot-session
+  when_to_use: Use when you need visual verification of specified website routes across screen sizes, and want to attach the screenshots to a PR
+  allowed-tools: Read Bash Glob Grep mcp__plugin_playwright_playwright__browser_navigate mcp__plugin_playwright_playwright__browser_resize mcp__plugin_playwright_playwright__browser_take_screenshot mcp__plugin_playwright_playwright__browser_snapshot

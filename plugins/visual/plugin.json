@@ -1,0 +1,12 @@
+{
+  "name": "visual",
+  "displayName": "Visual",
+  "version": "1.0.0",
+  "description": "Visual verification skills: dev server screenshots, UI regression checks",
+  "author": { "name": "Tom" },
+  "homepage": "https://github.com/treilly94/claude-skills",
+  "repository": "https://github.com/treilly94/claude-skills",
+  "license": "GPL-3.0",
+  "keywords": ["claude", "plugin", "skills", "commands", "visual", "screenshot", "playwright"],
+  "defaultEnabled": true
+}
