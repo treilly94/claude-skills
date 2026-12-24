@@ -20,7 +20,7 @@ effort: medium
 ## Instructions
 
 1. **Remote repos**: list open GitHub Issues via `list_issues` (filter by `state` if given). Review each for stale activity, missing labels, wrong assignees, or outdated milestones. Propose updates and apply them with `issue_write` (method `update`) or `update_issue_status` only after the user agrees.
-2. **Local repos**: review `planning/` markdown files and repo issue-tracking markdown; suggest edits, splits, or closures.
+2. **Local repos**: review repo issue-tracking markdown (GitHub Issues, repo CLAUDE.md, etc.); suggest edits, splits, or closures.
 3. **Report**: summarize what was triaged, updated, closed, and skipped, with reasons for each.
 
 ## Plugin
