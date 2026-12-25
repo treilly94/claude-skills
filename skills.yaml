@@ -15,6 +15,12 @@
   when_to_use: When changes are ready to commit and you want a conventional-commit message
   allowed-tools: Read Bash
 
+- name: pr
+  description: Open a pull request from the current branch so GitHub Actions runs its branch checks (work on a branch → checks on the branch → merge to main releases/deploys). Every PR body includes a copy-pasteable `## Run locally` section with instructions to check out the branch and run the dev server locally.
+  invocation: /code:pr
+  when_to_use: When the changes are committed on a feature branch and you want to open a PR targeting main
+  allowed-tools: Read Glob Grep Bash
+
 ## Backlog (/backlog)
 
 - name: add
