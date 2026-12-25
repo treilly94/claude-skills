@@ -29,7 +29,7 @@ Ask the user for each choice, then create files only after they confirm:
 6. **Remote**: GitHub only — `treilly94` for personal/POC work, `snailhat` for mature/production work.
 7. **CI**: GitHub Actions for lint, test, and CD; release-please for releases.
 8. **Issue tracking**: GitHub Issues for remote repos; Markdown files for local (no-remote) repos.
-9. **Default branch**: `main`.
+9. **Default branch**: `main`; new work happens on descriptive branches (`feat/<name>`, `fix/<name>`, `chore/<name>`), CI checks run on the branch via PR, and merging to `main` triggers release-please + deploy.
 10. **Deploy**: Fly.io or Firebase — ask which, or skip.
 
 Write nothing until the user confirms all choices.

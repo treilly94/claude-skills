@@ -17,7 +17,7 @@ Plugins:
 
 | Plugin | Prefix | Skills |
 | --- | --- | --- |
-| Code | `/code` | `review`, `commit` |
+| Code | `/code` | `review`, `commit`, `pr` |
 | Backlog | `/backlog` | `add`, `refine` |
 | Project | `/project` | `setup` |
 

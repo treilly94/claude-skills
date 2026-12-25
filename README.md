@@ -8,7 +8,7 @@ Skills are grouped into plugins, each with its own invocation prefix:
 
 | Plugin | Prefix | Skills |
 | --- | --- | --- |
-| Code | `/code` | `review`, `commit` |
+| Code | `/code` | `review`, `commit`, `pr` |
 | Backlog | `/backlog` | `add`, `refine` |
 | Project | `/project` | `setup` |
 
@@ -16,6 +16,7 @@ To invoke a skill:
 
 `/code:review [path]`
 `/code:commit [scope]`
+`/code:pr [title]`
 `/backlog:add [title]`
 `/backlog:refine [state]`
 `/project:setup <name>`
