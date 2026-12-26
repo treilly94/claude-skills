@@ -23,7 +23,7 @@ Plugins:
 
 ## Commands
 
-There is no build system, linter, or test suite — the repo is skill metadata, not compiled code. No package.json, Makefile, pyproject.toml, or CI config exists, so there are no build/lint/test commands to run.
+There is no build system, linter, or test suite — the repo is skill metadata, not compiled code. No package.json, Makefile, or pyproject.toml exists, so there are no build/lint/test commands to run. The only CI is the release-please workflow (`.github/workflows/release-please.yml`).
 
 - Add a skill: create `plugins/<plugin>/skills/<skill-name>/SKILL.md` with YAML frontmatter (at minimum `name` and `description`), then add a matching entry to `skills.yaml`.
 - Develop a skill: edit its SKILL.md and verify it by invoking `/<plugin>:<skill-name>` in Claude Code.
@@ -31,4 +31,6 @@ There is no build system, linter, or test suite — the repo is skill metadata, 
 
 ## Standards
 
-Licence: GPL-3.0 (OSI-approved, full text in LICENSE). Skill invocations are namespaced as `/<plugin>:<skill>`. Remote is the `treilly94` org (personal / POC work) per the workspace CLAUDE.md. These are existing-repo conventions — do not retro-apply new-project standards (GitHub Actions, release-please, etc.) to this repo.
+Licence: GPL-3.0 (OSI-approved, full text in LICENSE). Skill invocations are namespaced as `/<plugin>:<skill>`. Remote is the `treilly94` org (personal / POC work) per the workspace CLAUDE.md.
+
+Release: versioned with [release-please](https://github.com/googleapis/release-please). Conventional commits merged to `main` (`feat`/`fix`/… with optional `!`/`BREAKING CHANGE`) bump the repo version (`version.txt`, each `plugins/*/plugin.json`, `.claude-plugin/marketplace.json`), generate `CHANGELOG.md`, draft a release PR, and create a GitHub release/tag on merge.

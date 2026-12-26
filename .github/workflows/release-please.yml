@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Required for release-please to create the release PR and GitHub release.
+# The repo setting "Settings → Actions → General → Workflow permissions →
+# Allow GitHub Actions to create and approve pull requests" must also be enabled
+# (this is separate from the permissions block and cannot be set in workflow YAML).
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
+    steps:
+      - name: Release Please
+        id: release
+        uses: googleapis/release-please-action@v4
+        with:
+          release-type: simple
+          config-file: .release-please-config.json
