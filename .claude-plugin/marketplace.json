@@ -22,6 +22,13 @@
       "description": "Project setup skill: scaffold new projects following workspace standards",
       "version": "1.0.0",
       "defaultEnabled": true
+    },
+    {
+      "name": "visual",
+      "source": "./plugins/visual",
+      "description": "Visual verification skills: dev server screenshots, UI regression checks",
+      "version": "1.0.0",
+      "defaultEnabled": true
     }
   ]
 }
