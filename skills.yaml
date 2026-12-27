@@ -38,7 +38,7 @@
 ## Project (/project)
 
 - name: setup
-  description: Scaffold a new project following workspace standards (language, formatter, linter, build file, licence, GitHub remote, CI, deploy target)
+  description: Scaffold a new project following workspace standards (language, formatter, linter, build file, licence, GitHub remote, CI, GitHub repo settings, deploy target)
   invocation: /project:setup
   when_to_use: When starting a new project under ~/Documents/code
   allowed-tools: Read Write Bash Glob
